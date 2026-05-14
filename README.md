@@ -1,100 +1,108 @@
-# Highland Park Gentrification Map Visualization
+# Dasymetric Gentrification Mapping
 
-Interactive map visualization showing gentrification data, zoning information, and commercial building prices for Highland Park, Los Angeles.
+Interactive geospatial visualization system for analyzing gentrification patterns in Highland Park, Los Angeles using parcel-level zoning, tract-level displacement typologies, and commercial building price data.
 
-## 🚀 Deployment
+## Live Demo
 
-**⚠️ Important**: This repository has restrictions. To deploy, **copy this project to your own GitHub repository** and follow the deployment guide.
+```text
+https://avan-ramo.github.io/dasymetric-gentrification-mapping/
+```
 
-See **[DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md)** for complete deployment instructions.
+## Overview
 
-**Quick Summary**:
-1. Fork or copy this repository to your own GitHub account
-2. Update the base path in `.github/workflows/deploy.yml` with your repository name
-3. Enable GitHub Pages in your repository settings
-4. Your site will be deployed automatically!
+This project applies a dasymetric mapping approach to refine coarse census tract-level gentrification typologies into a finer parcel-level visualization. The system integrates residential zoning polygons, gentrification tract classifications, and commercial building footprints with Yelp-derived price indicators.
 
----
+Originally developed as a collaborative USC DSCI 554 research project, this repository contains a cleaned public version for continued development and portfolio presentation.
 
-## 🛠️ Tech Stack
+## Research Paper
 
-- **Vue 3** - Frontend framework
-- **Bootstrap 5.3.3** - UI styling and responsive design
-- **Leaflet** - Interactive maps
-- **D3.js** - Data visualization and SVG masking
-- **Turf.js** - Spatial analysis
+See:
 
-## 📦 Installation
+```text
+research_paper.pdf
+```
+
+## Tech Stack
+
+- Vue 3
+- Vite
+- Bootstrap 5.3.3
+- Leaflet
+- D3.js
+- Turf.js
+- GitHub Actions
+- GitHub Pages
+
+## Features
+
+- Interactive multi-layer map of Highland Park
+- Residential zoning layer with gentrification-based color gradients
+- Census tract boundary overlays
+- Commercial building footprints colored by price level
+- Layer controls and legends
+- Interactive popups with feature-level details
+- Client-side geospatial processing with Turf.js
+
+## Installation
 
 ```bash
 npm install
 ```
 
-## 🏃 Development
+## Development
 
 ```bash
 npm run dev
 ```
 
-Runs the app in development mode at `http://localhost:3000`
+Runs locally at:
 
-## 🏗️ Build
+```text
+http://localhost:3000
+```
+
+## Build
 
 ```bash
 npm run build
 ```
 
-Builds the app for production to the `dist/` folder.
+## Deployment
 
-## 📄 Features
+This project is deployed using GitHub Actions and GitHub Pages.
 
-- **Interactive Map Layers**:
-  - Toggleable zoning layer with gentrification-based color gradients
-  - Gentrification tract outlines
-  - Commercial building footprints with price colors
+See:
 
-- **Color Encoding**:
-  - Blue gradient for Single Family Residential zones
-  - Purple gradient for Multifamily Residential zones
-  - 5-level typology scale based on gentrification status
-
-- **User Interface**:
-  - Custom layer controls
-  - Split legend layout (zoning on right, others on left)
-  - Interactive popups with detailed information
-  - Hover effects with outline highlighting
-
-## 📝 Project Structure
-
+```text
+DEPLOYMENT_GUIDE.md
 ```
-project-team13/
+
+## Project Structure
+
+```text
+dasymetric-gentrification-mapping/
 ├── src/
 │   ├── components/
-│   │   ├── GentrificationMap.vue      # Main map container
-│   │   ├── ZoningLayer.vue            # Residential zones with gradients
-│   │   ├── GentrificationTractsLayer.vue  # Tract outlines
-│   │   ├── BuildingsWithPricesLayer.vue   # Commercial buildings
-│   │   └── Legend.vue                 # Map legends
-│   └── App.vue                        # Root component
-├── public/                            # Static assets (GeoJSON files)
+│   │   ├── GentrificationMap.vue
+│   │   ├── ZoningLayer.vue
+│   │   ├── GentrificationTractsLayer.vue
+│   │   ├── BuildingsWithPricesLayer.vue
+│   │   └── Legend.vue
+│   └── App.vue
+├── public/
+├── scripts/
 ├── .github/workflows/
-│   └── deploy.yml                     # GitHub Actions deployment
-└── package.json                       # Dependencies
-
+│   └── deploy.yml
+├── research_paper.pdf
+├── package.json
+├── vite.config.js
+└── README.md
 ```
 
-## 🔧 Configuration
+## Authors
 
-- **Base Path**: Configured in `vite.config.js` via `VITE_BASE_PATH` environment variable
-- **Build Output**: `dist/` directory
-- **Deployment**: GitHub Actions workflow included (requires copying to your own repo)
+Originally developed by Omar Nava, Xintong Liu, Chi-Fang Cheng, and YuanYuan Xue at the University of Southern California.
 
-## 📚 Documentation
+## License
 
-- **DEPLOYMENT_GUIDE.md** - Complete deployment instructions
-- See component files for detailed code documentation
-
-## 📄 License
-
-This project is part of a DSCI 554 course assignment.
-
+MIT License

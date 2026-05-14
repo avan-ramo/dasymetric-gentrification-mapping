@@ -1,57 +1,103 @@
-# Quick Start: Copy & Deploy
+# Quick Start
 
-## ⚠️ Repository Restrictions Notice
+## Run Locally
 
-**This repository has restrictions that prevent using GitHub Actions directly.**
+Install dependencies:
 
-You must **copy this project to your own GitHub repository** before deploying.
+```bash
+npm install
+```
 
----
+Start the development server:
 
-## 🚀 3-Step Deployment
+```bash
+npm run dev
+```
 
-### Step 1: Copy to Your Repository
+The application will run locally at:
 
-**Fork this repository:**
-1. Go to: https://github.com/DSCI-554/project-team13
-2. Click **"Fork"** button → Select your account
-3. Or create a new repository and push this code to it
-
-### Step 2: Update Repository Name in Config
-
-Edit `.github/workflows/deploy.yml`:
-- Find line 40: `VITE_BASE_PATH: '/project-team13/'`
-- Change `project-team13` to **your repository name**
-- Commit and push the change
-
-### Step 3: Enable GitHub Pages
-
-1. Go to your repository → **Settings** → **Pages**
-2. Under **Source**, select **"GitHub Actions"**
-3. Click **Static HTML option**
-4. Check **Actions** tab - deployment will run automatically
-
-**Your site will be live at**: `https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/`
+```text
+http://localhost:3000
+```
 
 ---
 
-## 📦 What's Included
+## Build for Production
 
-✅ **Vue 3** with **Bootstrap 5.3.3**  
-✅ **GitHub Actions** deployment workflow  
-✅ **Complete configuration** ready to use  
-
----
-
-## 📖 Full Instructions
-
-See **[DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md)** for detailed steps and troubleshooting.
+```bash
+npm run build
+```
 
 ---
 
-## 🆘 Need Help?
+## GitHub Pages Deployment
 
-- Check deployment workflow logs in the **Actions** tab
-- Verify base path matches your repository name
-- See DEPLOYMENT_GUIDE.md for troubleshooting tips
+This repository is configured for automatic deployment using **GitHub Actions** and **GitHub Pages**.
 
+### Enable GitHub Pages
+
+1. Open the repository on GitHub
+2. Navigate to:
+
+```text
+Settings → Pages
+```
+
+3. Under **Build and deployment**, select:
+
+```text
+GitHub Actions
+```
+
+4. Save the setting
+
+---
+
+## Deployment Workflow
+
+The deployment workflow is located at:
+
+```text
+.github/workflows/deploy.yml
+```
+
+The configured GitHub Pages base path is:
+
+```yaml
+VITE_BASE_PATH: "/dasymetric-gentrification-mapping/"
+```
+
+Pushing changes to the `main` branch automatically triggers deployment.
+
+---
+
+## Live Site
+
+```text
+https://avan-ramo.github.io/dasymetric-gentrification-mapping/
+```
+
+---
+
+## Tech Stack
+
+- Vue 3
+- Vite
+- Bootstrap 5
+- Leaflet
+- D3.js
+- Turf.js
+- GitHub Actions
+- GitHub Pages
+
+---
+
+## Additional Documentation
+
+See:
+
+```text
+DEPLOYMENT_GUIDE.md
+```
+
+for more detailed deployment and troubleshooting instructions.
